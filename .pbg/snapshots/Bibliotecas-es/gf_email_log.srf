@@ -1,0 +1,37 @@
+HA$PBExportHeader$gf_email_log.srf
+global type gf_email_log from function_object
+end type
+
+forward prototypes
+global subroutine gf_email_log (string ps_log, long pl_setor)
+end prototypes
+
+global subroutine gf_email_log (string ps_log, long pl_setor);String lvs_Assunto
+String lvs_Mensagem
+
+Long lvl_Cd_Mensagem
+
+lvs_Mensagem =	'Caro(a) usu$$HEX1$$e100$$ENDHEX$$rio(a),<br><br>'		+ &
+						'Houveram problemas durante a exporta$$HEX2$$e700e300$$ENDHEX$$o de alguns documentos. <br>'+ &
+						'Veja abaixo o log: <br>'		+ &
+						ps_log		+ &
+						'</ul></ul>';
+
+Choose Case pl_setor
+	Case 1 //Emails Inform$$HEX1$$e100$$ENDHEX$$tica
+		lvl_Cd_Mensagem = 1
+	Case 2 //Emails Fiscal
+		lvl_Cd_Mensagem = 2
+	Case 3 //Emails Financeiro
+		lvl_Cd_Mensagem = 3
+End Choose
+
+
+gf_ge202_envia_email_automatico(	lvl_Cd_Mensagem	, & 	
+												''						, &    	
+												lvs_Mensagem		, & 
+												{''})			
+
+
+end subroutine
+

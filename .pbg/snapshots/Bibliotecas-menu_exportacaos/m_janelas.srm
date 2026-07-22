@@ -1,0 +1,512 @@
+HA$PBExportHeader$m_janelas.srm
+forward
+global type m_janelas from m_mdi
+end type
+end forward
+
+global type m_janelas from m_mdi
+end type
+global m_janelas m_janelas
+
+on m_janelas.create
+m_janelas=this
+call super::create
+end on
+
+on m_janelas.destroy
+call super::destroy
+end on
+
+type m_arquivo from m_mdi`m_arquivo within m_janelas
+end type
+
+on m_arquivo.create
+call super::create
+end on
+
+on m_arquivo.destroy
+call super::destroy
+end on
+
+type m_salvarcomo from m_mdi`m_salvarcomo within m_arquivo
+end type
+
+on m_salvarcomo.create
+call super::create
+this.toolbaritemvisible = true
+end on
+
+on m_salvarcomo.destroy
+call super::destroy
+end on
+
+type m_-5 from m_mdi`m_-5 within m_arquivo
+end type
+
+on m_-5.create
+call super::create
+end on
+
+on m_-5.destroy
+call super::destroy
+end on
+
+type m_configurarimpressora from m_mdi`m_configurarimpressora within m_arquivo
+end type
+
+on m_configurarimpressora.create
+call super::create
+end on
+
+on m_configurarimpressora.destroy
+call super::destroy
+end on
+
+type m_imprimir from m_mdi`m_imprimir within m_arquivo
+end type
+
+on m_imprimir.create
+call super::create
+end on
+
+on m_imprimir.destroy
+call super::destroy
+end on
+
+type m_imprimirimediato from m_mdi`m_imprimirimediato within m_arquivo
+end type
+
+on m_imprimirimediato.create
+call super::create
+this.visible = true
+this.toolbaritemvisible = true
+end on
+
+on m_imprimirimediato.destroy
+call super::destroy
+end on
+
+type m_-1 from m_mdi`m_-1 within m_arquivo
+end type
+
+on m_-1.create
+call super::create
+end on
+
+on m_-1.destroy
+call super::destroy
+end on
+
+type m_alterasenha from m_mdi`m_alterasenha within m_arquivo
+end type
+
+on m_alterasenha.create
+call super::create
+end on
+
+on m_alterasenha.destroy
+call super::destroy
+end on
+
+type m_cadastrarimpressaodigital from m_mdi`m_cadastrarimpressaodigital within m_arquivo
+end type
+
+on m_cadastrarimpressaodigital.create
+call super::create
+end on
+
+on m_cadastrarimpressaodigital.destroy
+call super::destroy
+end on
+
+type m_trocadeusurio from m_mdi`m_trocadeusurio within m_arquivo
+end type
+
+on m_trocadeusurio.create
+call super::create
+end on
+
+on m_trocadeusurio.destroy
+call super::destroy
+end on
+
+type m_-7 from m_mdi`m_-7 within m_arquivo
+end type
+
+on m_-7.create
+call super::create
+end on
+
+on m_-7.destroy
+call super::destroy
+end on
+
+type m_sair from m_mdi`m_sair within m_arquivo
+end type
+
+on m_sair.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_sair.destroy
+call super::destroy
+end on
+
+type m_editar from m_mdi`m_editar within m_janelas
+end type
+
+on m_editar.create
+call super::create
+this.visible = true
+end on
+
+on m_editar.destroy
+call super::destroy
+end on
+
+type m_desfazer from m_mdi`m_desfazer within m_editar
+end type
+
+on m_desfazer.create
+call super::create
+this.toolbaritemvisible = true
+this.toolbaritemspace = 0
+end on
+
+on m_desfazer.destroy
+call super::destroy
+end on
+
+type m_-6 from m_mdi`m_-6 within m_editar
+end type
+
+on m_-6.create
+call super::create
+end on
+
+on m_-6.destroy
+call super::destroy
+end on
+
+type m_cortar from m_mdi`m_cortar within m_editar
+end type
+
+on m_cortar.create
+call super::create
+this.toolbaritemvisible = true
+end on
+
+on m_cortar.destroy
+call super::destroy
+end on
+
+type m_c from m_mdi`m_c within m_editar
+end type
+
+on m_c.create
+call super::create
+this.toolbaritemvisible = true
+end on
+
+on m_c.destroy
+call super::destroy
+end on
+
+type m_colar from m_mdi`m_colar within m_editar
+end type
+
+on m_colar.create
+call super::create
+this.toolbaritemvisible = true
+end on
+
+on m_colar.destroy
+call super::destroy
+end on
+
+type m_-11 from m_mdi`m_-11 within m_editar
+end type
+
+on m_-11.create
+call super::create
+end on
+
+on m_-11.destroy
+call super::destroy
+end on
+
+type m_recuperar from m_mdi`m_recuperar within m_editar
+end type
+
+on m_recuperar.create
+call super::create
+this.toolbaritemvisible = true
+end on
+
+on m_recuperar.destroy
+call super::destroy
+end on
+
+type m_-8 from m_mdi`m_-8 within m_editar
+end type
+
+on m_-8.create
+call super::create
+end on
+
+on m_-8.destroy
+call super::destroy
+end on
+
+type m_incluir from m_mdi`m_incluir within m_editar
+end type
+
+on m_incluir.create
+call super::create
+this.toolbaritemvisible = true
+end on
+
+on m_incluir.destroy
+call super::destroy
+end on
+
+type m_alterar from m_mdi`m_alterar within m_editar
+end type
+
+on m_alterar.create
+call super::create
+end on
+
+on m_alterar.destroy
+call super::destroy
+end on
+
+type m_excluir from m_mdi`m_excluir within m_editar
+end type
+
+on m_excluir.create
+call super::create
+this.toolbaritemvisible = true
+end on
+
+on m_excluir.destroy
+call super::destroy
+end on
+
+type m_-4 from m_mdi`m_-4 within m_editar
+end type
+
+on m_-4.create
+call super::create
+end on
+
+on m_-4.destroy
+call super::destroy
+end on
+
+type m_classificar from m_mdi`m_classificar within m_editar
+end type
+
+on m_classificar.create
+call super::create
+this.toolbaritemvisible = true
+end on
+
+on m_classificar.destroy
+call super::destroy
+end on
+
+type m_filtrar from m_mdi`m_filtrar within m_editar
+end type
+
+on m_filtrar.create
+call super::create
+this.toolbaritemvisible = true
+end on
+
+on m_filtrar.destroy
+call super::destroy
+end on
+
+type m_limparfiltro from m_mdi`m_limparfiltro within m_editar
+end type
+
+on m_limparfiltro.create
+call super::create
+this.toolbaritemvisible = true
+end on
+
+on m_limparfiltro.destroy
+call super::destroy
+end on
+
+type m_localizar from m_mdi`m_localizar within m_editar
+end type
+
+on m_localizar.create
+call super::create
+this.toolbaritemvisible = true
+end on
+
+on m_localizar.destroy
+call super::destroy
+end on
+
+type m_-2 from m_mdi`m_-2 within m_editar
+end type
+
+on m_-2.create
+call super::create
+end on
+
+on m_-2.destroy
+call super::destroy
+end on
+
+type m_confirmaroperacao from m_mdi`m_confirmaroperacao within m_editar
+end type
+
+on m_confirmaroperacao.create
+call super::create
+this.toolbaritemvisible = true
+end on
+
+on m_confirmaroperacao.destroy
+call super::destroy
+end on
+
+type m_cancelaroperacao from m_mdi`m_cancelaroperacao within m_editar
+end type
+
+on m_cancelaroperacao.create
+call super::create
+this.toolbaritemvisible = true
+end on
+
+on m_cancelaroperacao.destroy
+call super::destroy
+end on
+
+type m_-3 from m_mdi`m_-3 within m_editar
+end type
+
+on m_-3.create
+call super::create
+end on
+
+on m_-3.destroy
+call super::destroy
+end on
+
+type m_fecharjanela from m_mdi`m_fecharjanela within m_editar
+end type
+
+on m_fecharjanela.create
+call super::create
+this.toolbaritemvisible = true
+end on
+
+on m_fecharjanela.destroy
+call super::destroy
+end on
+
+type m_janela from m_mdi`m_janela within m_janelas
+end type
+
+on m_janela.create
+call super::create
+end on
+
+on m_janela.destroy
+call super::destroy
+end on
+
+type m_ladoaladohorizontalmente from m_mdi`m_ladoaladohorizontalmente within m_janela
+end type
+
+on m_ladoaladohorizontalmente.create
+call super::create
+end on
+
+on m_ladoaladohorizontalmente.destroy
+call super::destroy
+end on
+
+type m_ladoaladoverticalmente from m_mdi`m_ladoaladoverticalmente within m_janela
+end type
+
+on m_ladoaladoverticalmente.create
+call super::create
+end on
+
+on m_ladoaladoverticalmente.destroy
+call super::destroy
+end on
+
+type m_ladoaladoemcascata from m_mdi`m_ladoaladoemcascata within m_janela
+end type
+
+on m_ladoaladoemcascata.create
+call super::create
+end on
+
+on m_ladoaladoemcascata.destroy
+call super::destroy
+end on
+
+type m_ajuda from m_mdi`m_ajuda within m_janelas
+end type
+
+on m_ajuda.create
+call super::create
+end on
+
+on m_ajuda.destroy
+call super::destroy
+end on
+
+type m_help from m_mdi`m_help within m_ajuda
+end type
+
+on m_help.create
+call super::create
+end on
+
+on m_help.destroy
+call super::destroy
+end on
+
+type m_-1ajuda from m_mdi`m_-1ajuda within m_ajuda
+end type
+
+on m_-1ajuda.create
+call super::create
+end on
+
+on m_-1ajuda.destroy
+call super::destroy
+end on
+
+type m_sobre from m_mdi`m_sobre within m_ajuda
+end type
+
+on m_sobre.create
+call super::create
+end on
+
+on m_sobre.destroy
+call super::destroy
+end on
+
+type m_0 from m_mdi`m_0 within m_ajuda
+end type
+
+on m_0.create
+call super::create
+end on
+
+on m_0.destroy
+call super::destroy
+end on
+

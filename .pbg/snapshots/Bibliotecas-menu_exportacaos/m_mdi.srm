@@ -1,0 +1,599 @@
+HA$PBExportHeader$m_mdi.srm
+forward
+global type m_mdi from dc_m_mdi
+end type
+type m_0 from menu within m_ajuda
+end type
+type m_ajuda from dc_m_mdi`m_ajuda within m_mdi
+m_0 m_0
+end type
+end forward
+
+global type m_mdi from dc_m_mdi
+end type
+global m_mdi m_mdi
+
+on m_mdi.create
+m_mdi=this
+call super::create
+end on
+
+on m_mdi.destroy
+call super::destroy
+end on
+
+type m_arquivo from dc_m_mdi`m_arquivo within m_mdi
+end type
+
+on m_arquivo.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_arquivo.destroy
+call super::destroy
+end on
+
+type m_salvarcomo from dc_m_mdi`m_salvarcomo within m_arquivo
+end type
+
+on m_salvarcomo.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_salvarcomo.destroy
+call super::destroy
+end on
+
+type m_-5 from dc_m_mdi`m_-5 within m_arquivo
+end type
+
+on m_-5.create
+call super::create
+end on
+
+on m_-5.destroy
+call super::destroy
+end on
+
+type m_configurarimpressora from dc_m_mdi`m_configurarimpressora within m_arquivo
+end type
+
+on m_configurarimpressora.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_configurarimpressora.destroy
+call super::destroy
+end on
+
+type m_imprimir from dc_m_mdi`m_imprimir within m_arquivo
+end type
+
+on m_imprimir.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_imprimir.destroy
+call super::destroy
+end on
+
+type m_imprimirimediato from dc_m_mdi`m_imprimirimediato within m_arquivo
+end type
+
+on m_imprimirimediato.create
+call super::create
+end on
+
+on m_imprimirimediato.destroy
+call super::destroy
+end on
+
+type m_-1 from dc_m_mdi`m_-1 within m_arquivo
+end type
+
+on m_-1.create
+call super::create
+end on
+
+on m_-1.destroy
+call super::destroy
+end on
+
+type m_alterasenha from dc_m_mdi`m_alterasenha within m_arquivo
+end type
+
+on m_alterasenha.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_alterasenha.destroy
+call super::destroy
+end on
+
+type m_cadastrarimpressaodigital from dc_m_mdi`m_cadastrarimpressaodigital within m_arquivo
+end type
+
+on m_cadastrarimpressaodigital.create
+call super::create
+end on
+
+on m_cadastrarimpressaodigital.destroy
+call super::destroy
+end on
+
+type m_trocadeusurio from dc_m_mdi`m_trocadeusurio within m_arquivo
+end type
+
+on m_trocadeusurio.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_trocadeusurio.destroy
+call super::destroy
+end on
+
+type m_-7 from dc_m_mdi`m_-7 within m_arquivo
+end type
+
+on m_-7.create
+call super::create
+end on
+
+on m_-7.destroy
+call super::destroy
+end on
+
+type m_sair from dc_m_mdi`m_sair within m_arquivo
+end type
+
+on m_sair.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_sair.destroy
+call super::destroy
+end on
+
+type m_editar from dc_m_mdi`m_editar within m_mdi
+end type
+
+on m_editar.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_editar.destroy
+call super::destroy
+end on
+
+type m_desfazer from dc_m_mdi`m_desfazer within m_editar
+end type
+
+on m_desfazer.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_desfazer.destroy
+call super::destroy
+end on
+
+type m_-6 from dc_m_mdi`m_-6 within m_editar
+end type
+
+on m_-6.create
+call super::create
+end on
+
+on m_-6.destroy
+call super::destroy
+end on
+
+type m_cortar from dc_m_mdi`m_cortar within m_editar
+end type
+
+on m_cortar.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_cortar.destroy
+call super::destroy
+end on
+
+type m_c from dc_m_mdi`m_c within m_editar
+end type
+
+on m_c.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_c.destroy
+call super::destroy
+end on
+
+type m_colar from dc_m_mdi`m_colar within m_editar
+end type
+
+on m_colar.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_colar.destroy
+call super::destroy
+end on
+
+type m_-11 from dc_m_mdi`m_-11 within m_editar
+end type
+
+on m_-11.create
+call super::create
+end on
+
+on m_-11.destroy
+call super::destroy
+end on
+
+type m_recuperar from dc_m_mdi`m_recuperar within m_editar
+end type
+
+on m_recuperar.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_recuperar.destroy
+call super::destroy
+end on
+
+type m_-8 from dc_m_mdi`m_-8 within m_editar
+end type
+
+on m_-8.create
+call super::create
+end on
+
+on m_-8.destroy
+call super::destroy
+end on
+
+type m_incluir from dc_m_mdi`m_incluir within m_editar
+end type
+
+on m_incluir.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_incluir.destroy
+call super::destroy
+end on
+
+type m_alterar from dc_m_mdi`m_alterar within m_editar
+end type
+
+on m_alterar.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_alterar.destroy
+call super::destroy
+end on
+
+type m_excluir from dc_m_mdi`m_excluir within m_editar
+end type
+
+on m_excluir.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_excluir.destroy
+call super::destroy
+end on
+
+type m_-4 from dc_m_mdi`m_-4 within m_editar
+end type
+
+on m_-4.create
+call super::create
+end on
+
+on m_-4.destroy
+call super::destroy
+end on
+
+type m_classificar from dc_m_mdi`m_classificar within m_editar
+end type
+
+on m_classificar.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_classificar.destroy
+call super::destroy
+end on
+
+type m_filtrar from dc_m_mdi`m_filtrar within m_editar
+end type
+
+on m_filtrar.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_filtrar.destroy
+call super::destroy
+end on
+
+type m_limparfiltro from dc_m_mdi`m_limparfiltro within m_editar
+end type
+
+on m_limparfiltro.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_limparfiltro.destroy
+call super::destroy
+end on
+
+type m_localizar from dc_m_mdi`m_localizar within m_editar
+end type
+
+on m_localizar.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_localizar.destroy
+call super::destroy
+end on
+
+type m_sep0 from dc_m_mdi`m_sep0 within m_editar
+end type
+
+on m_sep0.create
+call super::create
+end on
+
+on m_sep0.destroy
+call super::destroy
+end on
+
+type m_historicoalteracoes from dc_m_mdi`m_historicoalteracoes within m_editar
+end type
+
+on m_historicoalteracoes.create
+call super::create
+end on
+
+on m_historicoalteracoes.destroy
+call super::destroy
+end on
+
+type m_-2 from dc_m_mdi`m_-2 within m_editar
+end type
+
+on m_-2.create
+call super::create
+end on
+
+on m_-2.destroy
+call super::destroy
+end on
+
+type m_confirmaroperacao from dc_m_mdi`m_confirmaroperacao within m_editar
+end type
+
+on m_confirmaroperacao.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_confirmaroperacao.destroy
+call super::destroy
+end on
+
+type m_cancelaroperacao from dc_m_mdi`m_cancelaroperacao within m_editar
+end type
+
+on m_cancelaroperacao.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_cancelaroperacao.destroy
+call super::destroy
+end on
+
+type m_-3 from dc_m_mdi`m_-3 within m_editar
+end type
+
+on m_-3.create
+call super::create
+end on
+
+on m_-3.destroy
+call super::destroy
+end on
+
+type m_fecharjanela from dc_m_mdi`m_fecharjanela within m_editar
+end type
+
+on m_fecharjanela.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_fecharjanela.destroy
+call super::destroy
+end on
+
+type m_janela from dc_m_mdi`m_janela within m_mdi
+end type
+
+on m_janela.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_janela.destroy
+call super::destroy
+end on
+
+type m_ladoaladohorizontalmente from dc_m_mdi`m_ladoaladohorizontalmente within m_janela
+end type
+
+on m_ladoaladohorizontalmente.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_ladoaladohorizontalmente.destroy
+call super::destroy
+end on
+
+type m_ladoaladoverticalmente from dc_m_mdi`m_ladoaladoverticalmente within m_janela
+end type
+
+on m_ladoaladoverticalmente.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_ladoaladoverticalmente.destroy
+call super::destroy
+end on
+
+type m_ladoaladoemcascata from dc_m_mdi`m_ladoaladoemcascata within m_janela
+end type
+
+on m_ladoaladoemcascata.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_ladoaladoemcascata.destroy
+call super::destroy
+end on
+
+type m_ajuda from dc_m_mdi`m_ajuda within m_mdi
+m_0 m_0
+end type
+
+on m_ajuda.create
+call super::create
+this.microhelp = ""
+this.m_0=create m_0
+this.Item[UpperBound(this.Item)+1]=this.m_0
+end on
+
+on m_ajuda.destroy
+call super::destroy
+destroy(this.m_0)
+end on
+
+type m_conteudo from dc_m_mdi`m_conteudo within m_ajuda
+end type
+
+on m_conteudo.create
+call super::create
+end on
+
+on m_conteudo.destroy
+call super::destroy
+end on
+
+type m_help from dc_m_mdi`m_help within m_ajuda
+end type
+
+on m_help.create
+call super::create
+end on
+
+on m_help.destroy
+call super::destroy
+end on
+
+type m_novidades from dc_m_mdi`m_novidades within m_ajuda
+end type
+
+on m_novidades.create
+call super::create
+end on
+
+on m_novidades.destroy
+call super::destroy
+end on
+
+type m_-1ajuda from dc_m_mdi`m_-1ajuda within m_ajuda
+end type
+
+on m_-1ajuda.create
+call super::create
+end on
+
+on m_-1ajuda.destroy
+call super::destroy
+end on
+
+type m_sobre from dc_m_mdi`m_sobre within m_ajuda
+end type
+
+on m_sobre.create
+call super::create
+this.microhelp = ""
+end on
+
+on m_sobre.destroy
+call super::destroy
+end on
+
+type m_0 from menu within m_ajuda
+end type
+
+on m_0.create
+call super::create
+this.text = "Log"
+this.menutextcolor = 134217735
+this.menubackcolor = 134217732
+this.menuhighlightcolor = 134217741
+this.textsize = -8
+this.weight = 400
+this.facename = "Tahoma"
+this.titlebackcolor = 134217730
+this.bitmapbackcolor = 12632256
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbartextcolor = 134217746
+this.toolbarbackcolor = 67108864
+this.toolbarhighlightcolor = 134217741
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_0.destroy
+call super::destroy
+end on
+
+event clicked;dc_uo_api lvo_api
+
+lvo_api = Create dc_uo_api
+
+lvo_api.of_shell_execute('notepad.exe', gvo_Aplicacao.ivs_Arquivo_LOG)
+
+Destroy(lvo_api)
+end event
+

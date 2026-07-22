@@ -1,0 +1,1030 @@
+{
+  "workspacePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\ExportacaoSupply",
+  "pbtFile": "Bibliotecas\\es.pbt",
+  "pbtAbsolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\ExportacaoSupply\\Bibliotecas\\es.pbt",
+  "pbtFiles": [
+    "Bibliotecas\\es.pbt",
+    "Bibliotecas\\es_grc.pbt",
+    "Bibliotecas\\ExportacaoSupply.pbt"
+  ],
+  "pblReferences": [
+    {
+      "relativePath": "Bibliotecas\\es.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\ExportacaoSupply\\Bibliotecas\\es.pbl",
+      "snapshotSubfolder": "Bibliotecas-es",
+      "displayName": "es.pbl",
+      "scope": "owned"
+    },
+    {
+      "relativePath": "Bibliotecas\\menu_exportacaos.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\ExportacaoSupply\\Bibliotecas\\menu_exportacaos.pbl",
+      "snapshotSubfolder": "Bibliotecas-menu_exportacaos",
+      "displayName": "menu_exportacaos.pbl",
+      "scope": "owned"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\classe_comum.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\classe_comum.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-classe_comum",
+      "displayName": "classe_comum.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ddw_comum.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ddw_comum.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ddw_comum",
+      "displayName": "ddw_comum.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge001.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge001.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge001",
+      "displayName": "ge001.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge002.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge002.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge002",
+      "displayName": "ge002.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge003.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge003.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge003",
+      "displayName": "ge003.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge008.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge008.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge008",
+      "displayName": "ge008.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge009.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge009.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge009",
+      "displayName": "ge009.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge010.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge010.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge010",
+      "displayName": "ge010.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge014.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge014.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge014",
+      "displayName": "ge014.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge020.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge020.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge020",
+      "displayName": "ge020.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge021.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge021.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge021",
+      "displayName": "ge021.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge022.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge022.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge022",
+      "displayName": "ge022.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge036.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge036.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge036",
+      "displayName": "ge036.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge040.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge040.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge040",
+      "displayName": "ge040.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge053.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge053.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge053",
+      "displayName": "ge053.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge073.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge073.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge073",
+      "displayName": "ge073.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge085.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge085.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge085",
+      "displayName": "ge085.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge096.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge096.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge096",
+      "displayName": "ge096.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge105.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge105.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge105",
+      "displayName": "ge105.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge120.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge120.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge120",
+      "displayName": "ge120.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge125.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge125.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge125",
+      "displayName": "ge125.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge135.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge135.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge135",
+      "displayName": "ge135.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge136.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge136.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge136",
+      "displayName": "ge136.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge137.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge137.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge137",
+      "displayName": "ge137.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge141.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge141.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge141",
+      "displayName": "ge141.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge149.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge149.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge149",
+      "displayName": "ge149.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge161.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge161.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge161",
+      "displayName": "ge161.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge162.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge162.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge162",
+      "displayName": "ge162.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge178.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge178.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge178",
+      "displayName": "ge178.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge195.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge195.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge195",
+      "displayName": "ge195.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge198.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge198.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge198",
+      "displayName": "ge198.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge202.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge202.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge202",
+      "displayName": "ge202.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge216.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge216.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge216",
+      "displayName": "ge216.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge219.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge219.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge219",
+      "displayName": "ge219.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge227.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge227.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge227",
+      "displayName": "ge227.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge234.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge234.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge234",
+      "displayName": "ge234.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge238.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge238.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge238",
+      "displayName": "ge238.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge250.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge250.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge250",
+      "displayName": "ge250.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge253.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge253.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge253",
+      "displayName": "ge253.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge258.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge258.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge258",
+      "displayName": "ge258.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge259.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge259.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge259",
+      "displayName": "ge259.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge260.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge260.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge260",
+      "displayName": "ge260.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge263.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge263.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge263",
+      "displayName": "ge263.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge321.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge321.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge321",
+      "displayName": "ge321.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge330.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge330.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge330",
+      "displayName": "ge330.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge344.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge344.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge344",
+      "displayName": "ge344.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge348.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge348.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge348",
+      "displayName": "ge348.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge415.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge415.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge415",
+      "displayName": "ge415.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge440.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge440.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge440",
+      "displayName": "ge440.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge467.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge467.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge467",
+      "displayName": "ge467.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge469.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge469.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge469",
+      "displayName": "ge469.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge470.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge470.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge470",
+      "displayName": "ge470.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge471.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge471.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge471",
+      "displayName": "ge471.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge472.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge472.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge472",
+      "displayName": "ge472.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge473.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge473.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge473",
+      "displayName": "ge473.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge480.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge480.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge480",
+      "displayName": "ge480.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge481.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge481.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge481",
+      "displayName": "ge481.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge486.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge486.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge486",
+      "displayName": "ge486.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge488.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge488.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge488",
+      "displayName": "ge488.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge492.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge492.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge492",
+      "displayName": "ge492.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge494.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge494.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge494",
+      "displayName": "ge494.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge497.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge497.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge497",
+      "displayName": "ge497.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge500.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge500.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge500",
+      "displayName": "ge500.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge501.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge501.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge501",
+      "displayName": "ge501.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge505.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge505.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge505",
+      "displayName": "ge505.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge508.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge508.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge508",
+      "displayName": "ge508.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge509.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge509.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge509",
+      "displayName": "ge509.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge510.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge510.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge510",
+      "displayName": "ge510.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge512.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge512.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge512",
+      "displayName": "ge512.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge514.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge514.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge514",
+      "displayName": "ge514.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge516.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge516.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge516",
+      "displayName": "ge516.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge518.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge518.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge518",
+      "displayName": "ge518.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge519.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge519.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge519",
+      "displayName": "ge519.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge524.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge524.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge524",
+      "displayName": "ge524.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge527.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge527.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge527",
+      "displayName": "ge527.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge530.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge530.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge530",
+      "displayName": "ge530.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge536.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge536.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge536",
+      "displayName": "ge536.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge537.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge537.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge537",
+      "displayName": "ge537.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge538.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge538.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge538",
+      "displayName": "ge538.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge540.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge540.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge540",
+      "displayName": "ge540.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge541.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge541.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge541",
+      "displayName": "ge541.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge543.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge543.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge543",
+      "displayName": "ge543.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge546.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge546.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge546",
+      "displayName": "ge546.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge547.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge547.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge547",
+      "displayName": "ge547.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge550.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge550.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge550",
+      "displayName": "ge550.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge551.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge551.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge551",
+      "displayName": "ge551.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge556.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge556.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge556",
+      "displayName": "ge556.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge560.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge560.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge560",
+      "displayName": "ge560.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge568.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge568.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge568",
+      "displayName": "ge568.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge570.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge570.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge570",
+      "displayName": "ge570.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge571.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge571.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge571",
+      "displayName": "ge571.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge572.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge572.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge572",
+      "displayName": "ge572.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge577.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge577.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge577",
+      "displayName": "ge577.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge580.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge580.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge580",
+      "displayName": "ge580.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge582.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge582.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge582",
+      "displayName": "ge582.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge583.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge583.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge583",
+      "displayName": "ge583.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge586.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge586.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge586",
+      "displayName": "ge586.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge600.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge600.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge600",
+      "displayName": "ge600.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge603.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge603.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge603",
+      "displayName": "ge603.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge609.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge609.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge609",
+      "displayName": "ge609.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge610.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge610.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge610",
+      "displayName": "ge610.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge614.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge614.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge614",
+      "displayName": "ge614.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge615.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge615.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge615",
+      "displayName": "ge615.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge616.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge616.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge616",
+      "displayName": "ge616.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge621.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge621.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge621",
+      "displayName": "ge621.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge622.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge622.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge622",
+      "displayName": "ge622.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge624.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge624.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge624",
+      "displayName": "ge624.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge631.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge631.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge631",
+      "displayName": "ge631.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge636.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge636.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge636",
+      "displayName": "ge636.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge637.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge637.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge637",
+      "displayName": "ge637.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge640.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge640.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge640",
+      "displayName": "ge640.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge641.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge641.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge641",
+      "displayName": "ge641.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge644.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge644.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge644",
+      "displayName": "ge644.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge647.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge647.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge647",
+      "displayName": "ge647.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge650.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge650.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge650",
+      "displayName": "ge650.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge655.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge655.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge655",
+      "displayName": "ge655.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge659.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge659.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge659",
+      "displayName": "ge659.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge662.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge662.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge662",
+      "displayName": "ge662.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge666.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge666.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge666",
+      "displayName": "ge666.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge672.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge672.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge672",
+      "displayName": "ge672.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge673.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge673.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge673",
+      "displayName": "ge673.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "..\\Comuns\\Bibliotecas\\ge674.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\Comuns\\Bibliotecas\\ge674.pbl",
+      "snapshotSubfolder": "Comuns-Bibliotecas-ge674",
+      "displayName": "ge674.pbl",
+      "scope": "external"
+    },
+    {
+      "relativePath": "Bibliotecas\\es107.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\ExportacaoSupply\\Bibliotecas\\es107.pbl",
+      "snapshotSubfolder": "Bibliotecas-es107",
+      "displayName": "es107.pbl",
+      "scope": "owned"
+    },
+    {
+      "relativePath": "Bibliotecas\\es108.pbl",
+      "absolutePath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\ExportacaoSupply\\Bibliotecas\\es108.pbl",
+      "snapshotSubfolder": "Bibliotecas-es108",
+      "displayName": "es108.pbl",
+      "scope": "owned"
+    }
+  ],
+  "pblFiles": [
+    "Bibliotecas\\es.pbl",
+    "Bibliotecas\\menu_exportacaos.pbl",
+    "..\\Comuns\\Bibliotecas\\classe_comum.pbl",
+    "..\\Comuns\\Bibliotecas\\ddw_comum.pbl",
+    "..\\Comuns\\Bibliotecas\\ge001.pbl",
+    "..\\Comuns\\Bibliotecas\\ge002.pbl",
+    "..\\Comuns\\Bibliotecas\\ge003.pbl",
+    "..\\Comuns\\Bibliotecas\\ge008.pbl",
+    "..\\Comuns\\Bibliotecas\\ge009.pbl",
+    "..\\Comuns\\Bibliotecas\\ge010.pbl",
+    "..\\Comuns\\Bibliotecas\\ge014.pbl",
+    "..\\Comuns\\Bibliotecas\\ge020.pbl",
+    "..\\Comuns\\Bibliotecas\\ge021.pbl",
+    "..\\Comuns\\Bibliotecas\\ge022.pbl",
+    "..\\Comuns\\Bibliotecas\\ge036.pbl",
+    "..\\Comuns\\Bibliotecas\\ge040.pbl",
+    "..\\Comuns\\Bibliotecas\\ge053.pbl",
+    "..\\Comuns\\Bibliotecas\\ge073.pbl",
+    "..\\Comuns\\Bibliotecas\\ge085.pbl",
+    "..\\Comuns\\Bibliotecas\\ge096.pbl",
+    "..\\Comuns\\Bibliotecas\\ge105.pbl",
+    "..\\Comuns\\Bibliotecas\\ge120.pbl",
+    "..\\Comuns\\Bibliotecas\\ge125.pbl",
+    "..\\Comuns\\Bibliotecas\\ge135.pbl",
+    "..\\Comuns\\Bibliotecas\\ge136.pbl",
+    "..\\Comuns\\Bibliotecas\\ge137.pbl",
+    "..\\Comuns\\Bibliotecas\\ge141.pbl",
+    "..\\Comuns\\Bibliotecas\\ge149.pbl",
+    "..\\Comuns\\Bibliotecas\\ge161.pbl",
+    "..\\Comuns\\Bibliotecas\\ge162.pbl",
+    "..\\Comuns\\Bibliotecas\\ge178.pbl",
+    "..\\Comuns\\Bibliotecas\\ge195.pbl",
+    "..\\Comuns\\Bibliotecas\\ge198.pbl",
+    "..\\Comuns\\Bibliotecas\\ge202.pbl",
+    "..\\Comuns\\Bibliotecas\\ge216.pbl",
+    "..\\Comuns\\Bibliotecas\\ge219.pbl",
+    "..\\Comuns\\Bibliotecas\\ge227.pbl",
+    "..\\Comuns\\Bibliotecas\\ge234.pbl",
+    "..\\Comuns\\Bibliotecas\\ge238.pbl",
+    "..\\Comuns\\Bibliotecas\\ge250.pbl",
+    "..\\Comuns\\Bibliotecas\\ge253.pbl",
+    "..\\Comuns\\Bibliotecas\\ge258.pbl",
+    "..\\Comuns\\Bibliotecas\\ge259.pbl",
+    "..\\Comuns\\Bibliotecas\\ge260.pbl",
+    "..\\Comuns\\Bibliotecas\\ge263.pbl",
+    "..\\Comuns\\Bibliotecas\\ge321.pbl",
+    "..\\Comuns\\Bibliotecas\\ge330.pbl",
+    "..\\Comuns\\Bibliotecas\\ge344.pbl",
+    "..\\Comuns\\Bibliotecas\\ge348.pbl",
+    "..\\Comuns\\Bibliotecas\\ge415.pbl",
+    "..\\Comuns\\Bibliotecas\\ge440.pbl",
+    "..\\Comuns\\Bibliotecas\\ge467.pbl",
+    "..\\Comuns\\Bibliotecas\\ge469.pbl",
+    "..\\Comuns\\Bibliotecas\\ge470.pbl",
+    "..\\Comuns\\Bibliotecas\\ge471.pbl",
+    "..\\Comuns\\Bibliotecas\\ge472.pbl",
+    "..\\Comuns\\Bibliotecas\\ge473.pbl",
+    "..\\Comuns\\Bibliotecas\\ge480.pbl",
+    "..\\Comuns\\Bibliotecas\\ge481.pbl",
+    "..\\Comuns\\Bibliotecas\\ge486.pbl",
+    "..\\Comuns\\Bibliotecas\\ge488.pbl",
+    "..\\Comuns\\Bibliotecas\\ge492.pbl",
+    "..\\Comuns\\Bibliotecas\\ge494.pbl",
+    "..\\Comuns\\Bibliotecas\\ge497.pbl",
+    "..\\Comuns\\Bibliotecas\\ge500.pbl",
+    "..\\Comuns\\Bibliotecas\\ge501.pbl",
+    "..\\Comuns\\Bibliotecas\\ge505.pbl",
+    "..\\Comuns\\Bibliotecas\\ge508.pbl",
+    "..\\Comuns\\Bibliotecas\\ge509.pbl",
+    "..\\Comuns\\Bibliotecas\\ge510.pbl",
+    "..\\Comuns\\Bibliotecas\\ge512.pbl",
+    "..\\Comuns\\Bibliotecas\\ge514.pbl",
+    "..\\Comuns\\Bibliotecas\\ge516.pbl",
+    "..\\Comuns\\Bibliotecas\\ge518.pbl",
+    "..\\Comuns\\Bibliotecas\\ge519.pbl",
+    "..\\Comuns\\Bibliotecas\\ge524.pbl",
+    "..\\Comuns\\Bibliotecas\\ge527.pbl",
+    "..\\Comuns\\Bibliotecas\\ge530.pbl",
+    "..\\Comuns\\Bibliotecas\\ge536.pbl",
+    "..\\Comuns\\Bibliotecas\\ge537.pbl",
+    "..\\Comuns\\Bibliotecas\\ge538.pbl",
+    "..\\Comuns\\Bibliotecas\\ge540.pbl",
+    "..\\Comuns\\Bibliotecas\\ge541.pbl",
+    "..\\Comuns\\Bibliotecas\\ge543.pbl",
+    "..\\Comuns\\Bibliotecas\\ge546.pbl",
+    "..\\Comuns\\Bibliotecas\\ge547.pbl",
+    "..\\Comuns\\Bibliotecas\\ge550.pbl",
+    "..\\Comuns\\Bibliotecas\\ge551.pbl",
+    "..\\Comuns\\Bibliotecas\\ge556.pbl",
+    "..\\Comuns\\Bibliotecas\\ge560.pbl",
+    "..\\Comuns\\Bibliotecas\\ge568.pbl",
+    "..\\Comuns\\Bibliotecas\\ge570.pbl",
+    "..\\Comuns\\Bibliotecas\\ge571.pbl",
+    "..\\Comuns\\Bibliotecas\\ge572.pbl",
+    "..\\Comuns\\Bibliotecas\\ge577.pbl",
+    "..\\Comuns\\Bibliotecas\\ge580.pbl",
+    "..\\Comuns\\Bibliotecas\\ge582.pbl",
+    "..\\Comuns\\Bibliotecas\\ge583.pbl",
+    "..\\Comuns\\Bibliotecas\\ge586.pbl",
+    "..\\Comuns\\Bibliotecas\\ge600.pbl",
+    "..\\Comuns\\Bibliotecas\\ge603.pbl",
+    "..\\Comuns\\Bibliotecas\\ge609.pbl",
+    "..\\Comuns\\Bibliotecas\\ge610.pbl",
+    "..\\Comuns\\Bibliotecas\\ge614.pbl",
+    "..\\Comuns\\Bibliotecas\\ge615.pbl",
+    "..\\Comuns\\Bibliotecas\\ge616.pbl",
+    "..\\Comuns\\Bibliotecas\\ge621.pbl",
+    "..\\Comuns\\Bibliotecas\\ge622.pbl",
+    "..\\Comuns\\Bibliotecas\\ge624.pbl",
+    "..\\Comuns\\Bibliotecas\\ge631.pbl",
+    "..\\Comuns\\Bibliotecas\\ge636.pbl",
+    "..\\Comuns\\Bibliotecas\\ge637.pbl",
+    "..\\Comuns\\Bibliotecas\\ge640.pbl",
+    "..\\Comuns\\Bibliotecas\\ge641.pbl",
+    "..\\Comuns\\Bibliotecas\\ge644.pbl",
+    "..\\Comuns\\Bibliotecas\\ge647.pbl",
+    "..\\Comuns\\Bibliotecas\\ge650.pbl",
+    "..\\Comuns\\Bibliotecas\\ge655.pbl",
+    "..\\Comuns\\Bibliotecas\\ge659.pbl",
+    "..\\Comuns\\Bibliotecas\\ge662.pbl",
+    "..\\Comuns\\Bibliotecas\\ge666.pbl",
+    "..\\Comuns\\Bibliotecas\\ge672.pbl",
+    "..\\Comuns\\Bibliotecas\\ge673.pbl",
+    "..\\Comuns\\Bibliotecas\\ge674.pbl",
+    "Bibliotecas\\es107.pbl",
+    "Bibliotecas\\es108.pbl"
+  ],
+  "exportFolder": ".pbg/temp",
+  "orcaPath": "C:\\Users\\995670.CLAMED\\Desenvolvimentos\\sistemas-pb-clamed\\ExportacaoSupply\\pborca.exe",
+  "gitRemote": "origin",
+  "currentBranch": "main",
+  "protectedBranches": [
+    "main",
+    "master"
+  ]
+}
